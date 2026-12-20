@@ -3,7 +3,7 @@ from utils import charger_donnees, calculer_total_ventes
 
 st.title("Tableau de bord des ventes")
 st.caption("Version 1.1.0 - Suivi des ventes")
-st.warning("ERREUR D'AFFICHAGE - simulation TP05")
+
 df = charger_donnees()
 total = calculer_total_ventes(df)
 
